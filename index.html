@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>To Do List</h1>
+        <p id="mainText">Siyahınıza tapşırıqlar əlavə etməyə başlayın!</p>
+        <div>
+            <button id="addTask" class="sameBtns">Tapşırıq əlavə et</button>
+            <button id="clear" class="sameBtns deleteBtn hidden">Hamısını sil</button>
+        </div>
+
+        <div id="taskList">
+            <div id="taskContent">
+                
+            </div>
+        </div>
+    </div>
+
+    <div class="overlay hidden"></div>
+
+    <!-- Modal Page -->
+    <div class="modal-window hidden">
+        <button class="closeModal xBtn" >X</button>
+        <h2>Tapşırıq əlavə et</h2>
+        <input type="text" id="taskInput" placeholder="Tapşırıq daxil edin" maxlength="50">
+        <button id="submitTask">Əlavə et</button>
+    </div>
+
+    <!-- Delete Modal Page -->
+    <div class="modal hidden" id="delete-modal">
+        <div class="modal-content">
+            <button class="closeModal xBtn" >X</button>
+            <p id="delete-message">Tapşırığı silmək istədiyinizə əminsiniz?</p>
+            <button id="confirmDelete" class="sameBtns deleteBtn">Sil</button>
+            <button id="cancelDelete" class="sameBtns editBtn">İmtina</button>
+        </div>
+    </div>
+
+    <!-- Clear Storage Modal Page -->
+    <div class="clearModal hidden">
+        <div class="clearContent">
+            <button class="closeModal xBtn">X</button>
+            <p>Bütün tapşırıqları silməkdən əminsiniz?</p>
+            <button class="sameBtns deleteBtn" id="clearBtn">Sil</button>
+            <button class="sameBtns editBtn" id="reject">İmtina</button>
+        </div>
+    </div>
+
+
+    <script src="main.js"></script>
+</body>
+</html>

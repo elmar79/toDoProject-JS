@@ -1,0 +1,209 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    position: relative;
+    width: 100%;
+}
+
+.sameBtns {
+    cursor: pointer;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 10px;
+    background-color: green;
+    color: white;
+    font-weight: bold;
+}
+
+.editBtn {
+    background-color: blue;
+}
+
+
+.deleteBtn {
+    background-color: red;
+}
+
+.sameBtns:hover {
+    transform: translateY(-2px);
+    background-color: rgb(0, 92, 0);
+}
+
+.editBtn:hover {
+    background-color: rgb(3, 3, 206);
+}
+
+.deleteBtn:hover {
+    background-color: rgb(195, 3, 3);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(3px);
+    z-index: 5;
+}
+
+.modal-window {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 400px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    padding: 25px 20px;
+    z-index: 10;
+    font-family: sans-serif;
+}
+
+.modal-window h2 {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.modal-window input {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.modal-window button{
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #28a745;
+    color: white;
+}
+
+
+.modal-window button:hover {
+    background-color: #218838;
+}
+
+.xBtn {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+}
+
+#taskList {
+    margin-top: 20px;
+    width: 100%;
+}
+
+#taskContent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    flex-direction: column;
+    width: 90%;
+    margin: 0 auto;
+} 
+
+.cardContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    background-color: #e0f7e9;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 128, 0, 0.15);
+    transition: transform 0.2s ease;
+    border: 1px solid #a5d6a7;
+    width: 100%;
+}
+
+.cardContent {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.taskCheckbox {
+    width: 20px;
+    height: 20px;
+    margin-right: 15px;
+    cursor: pointer;
+    accent-color: #2e7d32;
+}
+
+.taskInfo {
+    flex-grow: 1;
+}
+
+.taskInfo h2 {
+    font-size: 20px;
+    color: #1b5e20;
+}
+
+.taskInfo p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    color: #4caf50; 
+}
+
+.btnContainer {
+    display: flex;
+    gap: 15px;
+}
+
+.modal,
+.clearModal
+{
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 400px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    padding: 25px 20px;
+    z-index: 10;
+    font-family: sans-serif;
+}
+
+.modal button,
+.clearModal button {
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
